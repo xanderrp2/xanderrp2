@@ -6,7 +6,7 @@
 
 <img align="right" width=200px alt="Unicorn" src="https://media.tenor.com/yCFHzEvKa9MAAAAi/hello.gif"/>
 
-I am a **Computer Science & Financial Management** student, @ the University of Waterloo, currently in my 2B term. I am expanding my knowledge in both back-end and front-end development. I have experience as a Data Engineer, Web developer, and Business assistant. My goal is to strengthen my development skills and learn new technologies. I always love learning something new
+I am a **Computer Science & Financial Management** student @ the University of Waterloo, currently in my 3A term. I am expanding my knowledge in both back-end and front-end development. I have experience as a Data Engineer, Web developer, and Business assistant. My goal is to strengthen my development skills and learn new technologies. I always love learning something new
 
 <!-- Profile Trophies -->
 <div align="center">
